@@ -1,6 +1,6 @@
-## Getting started :trophy:
+## Getting started :flags:
 
-#### 1. Let's start your new workspace with the following options:  
+#### Let's start your new workspace with the following options:  
 * **Context URL**, paste it with this:
 ```
 https://github.com/jibjunsu/frontend-exercise/tree/main
@@ -10,24 +10,24 @@ https://github.com/jibjunsu/frontend-exercise/tree/main
 
 ***
 
+## Let's build from here: :trophy:
 
-#### 2. Now let's update the headline from "Hello new coder:)" to "Your application details".
+#### 1. Now let's update the headline from "Hello new coder:)" to "Your application details".
 ```
 <h2 nxHeadline="subsection-medium" class="nx-font-weight-light nx-margin-bottom-2m">
 	Your application details
 </h2>
 ```
 
-***
 
-#### 3. Next, change the red submit button to a purple one.
+
+#### 2. Next, change the red submit button to a purple one.
 ```
 <button nxButton="cta" type="submit" (click)="openSubmitDialog()" [disabled]="formGroup.invalid">Submit</button>
 ```
 
-***
 
-#### 4. Finally, add a phone field and its validation.
+#### 3. Finally, add a phone field and its validation.
 
 _app.component.html_
 ```
