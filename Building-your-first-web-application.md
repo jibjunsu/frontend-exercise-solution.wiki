@@ -1,4 +1,6 @@
-#### 1. Let's start your new workspace with the following options:
+## Getting started :trophy:
+
+#### 1. Let's start your new workspace with the following options:  
 * **Context URL**, paste it with this:
 ```
 https://github.com/jibjunsu/frontend-exercise/tree/main
