@@ -17,7 +17,7 @@ https://github.com/jibjunsu/frontend-exercise/tree/main
 ```
 #### 4. Finally, add a phone field and its validation.
 
-app.component.html
+_app.component.html_
 ```
 <div nxCol="12,12,6">
 	<nx-formfield nxLabel="Phone">
@@ -26,11 +26,11 @@ app.component.html
 	</nx-formfield>
 </div>
 ```
-app.module.ts
+_app.module.ts_
 ```
 import { NxPhoneInputModule } from '@aposin/ng-aquila/phone-input';
 ```
-app.component.ts
+_app.component.ts_
 ```
 phone: ['', Validators.required],
 ```
