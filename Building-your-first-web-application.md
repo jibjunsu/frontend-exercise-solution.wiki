@@ -1,9 +1,9 @@
 #### 1. Let's start your new workspace with the following options:
-* Context URL, paste it with this:
+* **Context URL**, paste it with this:
 ```
 https://github.com/jibjunsu/frontend-exercise/tree/main
 ```
-* Editor and Class, keep it set to default.
+* **Editor and Class**, keep it set to default.
 
 
 ***
