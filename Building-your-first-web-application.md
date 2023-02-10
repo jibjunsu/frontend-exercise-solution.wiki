@@ -4,7 +4,7 @@
 https://github.com/jibjunsu/frontend-exercise/tree/main
 ```
 * **Editor and Class**, keep it set to default.
-
+<img src="https://user-images.githubusercontent.com/8939566/218148407-2d9d5e4c-e13d-464b-8ba3-a9ba01b45bd0.png" width="200">
 
 ***
 
