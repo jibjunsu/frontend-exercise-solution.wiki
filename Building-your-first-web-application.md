@@ -7,9 +7,11 @@ https://github.com/jibjunsu/frontend-exercise/tree/main
 
 #### 2. Now let's update the headline from "Hello new coder:)" to "Your application details"
 ```
-<h2 nxHeadline="subsection-medium" class="nx-font-weight-light nx-margin-bottom-2m">Your application details</h2>
+<h2 nxHeadline="subsection-medium" class="nx-font-weight-light nx-margin-bottom-2m">
+	Your application details
+</h2>
 ```
-#### 3. Next, change the red submit button to a blue one.
+#### 3. Next, change the red submit button to a purple one.
 ```
 <button nxButton="cta" type="submit" (click)="openSubmitDialog()" [disabled]="formGroup.invalid">Submit</button>
 ```
