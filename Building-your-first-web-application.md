@@ -9,7 +9,26 @@ https://github.com/jibjunsu/frontend-exercise/tree/main
 ```
 <h2 nxHeadline="subsection-medium" class="nx-font-weight-light nx-margin-bottom-2m">Your application details</h2>
 ```
-#### 3. Let's change the red submit button to a blue one.
+#### 3. Next, change the red submit button to a blue one.
 ```
 <button nxButton="cta" type="submit" (click)="openSubmitDialog()" [disabled]="formGroup.invalid">Submit</button>
+```
+#### 4. Finally, add a phone field and its validation
+
+app.component.html
+```
+<div nxCol="12,12,6">
+	<nx-formfield nxLabel="Phone">
+		<nx-phone-input countryCode="TH" formControlName="phone"></nx-phone-input>
+		<nx-error nxFormfieldError> Please provide a valid phone number. </nx-error>
+	</nx-formfield>
+</div>
+```
+app.module.ts
+```
+import { NxPhoneInputModule } from '@aposin/ng-aquila/phone-input';
+```
+app.component.ts
+```
+phone: ['', Validators.required],
 ```
