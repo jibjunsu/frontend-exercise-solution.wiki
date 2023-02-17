@@ -46,7 +46,7 @@ _app.component.ts_
 ```
 phone: ['', Validators.required],
 ```
-
+***
 ## Here is how our final app looks! :rocket: 
 
 <img src="https://github.com/jibjunsu/frontend-exercise/blob/main/src/assets/insurance-app.PNG" width="500">
