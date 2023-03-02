@@ -1,6 +1,6 @@
 ## Getting started :flags:
 
-#### Let's start your new workspace with the following options:  
+#### Let's start your new workspace on [Gitpod](https://gitpod.io/workspaces/) with the following options:  
 * **Context URL**, paste it with this:
 ```
 https://github.com/jibjunsu/frontend-exercise/tree/main
